@@ -26,3 +26,25 @@
 /dataset_segmentado/Images/2/pulmones
 
 /classfication_result/tensorboard_logs
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebook / test / tool cache
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS files
+.DS_Store
+
+# Experiment outputs
+/runs/
+*.log

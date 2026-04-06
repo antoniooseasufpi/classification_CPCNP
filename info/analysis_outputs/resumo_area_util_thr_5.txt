@@ -1,0 +1,101 @@
+ANALISE EXPLORATORIA DA AREA UTIL
+dataset_root: /Users/Oseas/Documents/joyce/dataset
+output_csv: /Users/Oseas/Documents/joyce/classification_CPCNP/info/analysis_outputs/area_util_por_fatia_thr_5.csv
+threshold: 5
+total_fatias: 5061
+patch_area: 50625
+
+[resumo_global]
+useful_pixels_mean: 913.13
+useful_pixels_median: 343.00
+useful_pixels_p90: 2095.00
+useful_pixels_p95: 3834.00
+useful_pixels_p99: 10026.20
+useful_pct_mean: 0.0180
+useful_pct_median: 0.0068
+useful_pct_p90: 0.0414
+useful_pct_p95: 0.0757
+useful_pct_p99: 0.1980
+bbox_side_mean: 33.71
+bbox_side_median: 26.00
+bbox_side_p90: 65.00
+bbox_side_p95: 87.00
+bbox_side_p99: 145.40
+bbox_pct_mean: 0.0289
+bbox_pct_p95: 0.1201
+bbox_fill_mean: 0.6594
+bbox_fill_median: 0.6752
+
+[fatias_com_bbox_grande]
+bbox_side_ge_150: 47 (0.0093)
+bbox_side_ge_175: 10 (0.0020)
+bbox_side_ge_200: 1 (0.0002)
+bbox_side_ge_210: 1 (0.0002)
+bbox_side_ge_220: 1 (0.0002)
+bbox_side_ge_225: 1 (0.0002)
+
+[fatias_com_area_util_relevante]
+useful_pct_ge_0.10: 174 (0.0344)
+useful_pct_ge_0.20: 50 (0.0099)
+useful_pct_ge_0.30: 6 (0.0012)
+useful_pct_ge_0.40: 0 (0.0000)
+useful_pct_ge_0.50: 0 (0.0000)
+
+[resumo_por_split_e_classe]
+test | Adenocarcinoma (NSCLC) | fatias=526 | pacientes=50 | useful_pct_mean=0.0301 | useful_pct_p95=0.2214 | bbox_side_p95=156.00
+test | Carcinoma Escamoso (NSCLC) | fatias=245 | pacientes=19 | useful_pct_mean=0.0369 | useful_pct_p95=0.1383 | bbox_side_p95=124.80
+train | Adenocarcinoma (NSCLC) | fatias=2439 | pacientes=233 | useful_pct_mean=0.0150 | useful_pct_p95=0.0560 | bbox_side_p95=76.00
+train | Carcinoma Escamoso (NSCLC) | fatias=1082 | pacientes=85 | useful_pct_mean=0.0162 | useful_pct_p95=0.0504 | bbox_side_p95=93.00
+val | Adenocarcinoma (NSCLC) | fatias=557 | pacientes=50 | useful_pct_mean=0.0119 | useful_pct_p95=0.0541 | bbox_side_p95=68.00
+val | Carcinoma Escamoso (NSCLC) | fatias=212 | pacientes=18 | useful_pct_mean=0.0266 | useful_pct_p95=0.1021 | bbox_side_p95=86.00
+
+[top_bbox_max_side]
+225 | train | Carcinoma Escamoso (NSCLC) | 117502 | 117502_1_119.png | useful=511 | useful_pct=0.0101 | bbox=28x225 | bbox_fill=0.0811
+182 | train | Adenocarcinoma (NSCLC) | 213439 | 213439_2_147.png | useful=10811 | useful_pct=0.2136 | bbox=182x137 | bbox_fill=0.4336
+181 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_57.png | useful=8698 | useful_pct=0.1718 | bbox=181x134 | bbox_fill=0.3586
+180 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_58.png | useful=9561 | useful_pct=0.1889 | bbox=180x135 | bbox_fill=0.3935
+179 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_56.png | useful=7689 | useful_pct=0.1519 | bbox=179x133 | bbox_fill=0.3230
+179 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_70.png | useful=17191 | useful_pct=0.3396 | bbox=179x125 | bbox_fill=0.7683
+177 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_69.png | useful=16959 | useful_pct=0.3350 | bbox=177x125 | bbox_fill=0.7665
+177 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_71.png | useful=17025 | useful_pct=0.3363 | bbox=177x125 | bbox_fill=0.7695
+175 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_59.png | useful=10306 | useful_pct=0.2036 | bbox=175x134 | bbox_fill=0.4395
+175 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_72.png | useful=16604 | useful_pct=0.3280 | bbox=175x125 | bbox_fill=0.7590
+172 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_60.png | useful=11269 | useful_pct=0.2226 | bbox=172x133 | bbox_fill=0.4926
+172 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_61.png | useful=11443 | useful_pct=0.2260 | bbox=172x132 | bbox_fill=0.5040
+172 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_63.png | useful=12662 | useful_pct=0.2501 | bbox=172x132 | bbox_fill=0.5577
+172 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_73.png | useful=16104 | useful_pct=0.3181 | bbox=172x125 | bbox_fill=0.7490
+172 | train | Adenocarcinoma (NSCLC) | 213439 | 213439_2_146.png | useful=9961 | useful_pct=0.1968 | bbox=172x135 | bbox_fill=0.4290
+
+[top_useful_pixels]
+17191 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_70.png | useful=17191 | useful_pct=0.3396 | bbox=179x125 | bbox_fill=0.7683
+17025 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_71.png | useful=17025 | useful_pct=0.3363 | bbox=177x125 | bbox_fill=0.7695
+16959 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_69.png | useful=16959 | useful_pct=0.3350 | bbox=177x125 | bbox_fill=0.7665
+16604 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_72.png | useful=16604 | useful_pct=0.3280 | bbox=175x125 | bbox_fill=0.7590
+16104 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_73.png | useful=16104 | useful_pct=0.3181 | bbox=172x125 | bbox_fill=0.7490
+15747 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_74.png | useful=15747 | useful_pct=0.3111 | bbox=170x125 | bbox_fill=0.7410
+15105 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_75.png | useful=15105 | useful_pct=0.2984 | bbox=168x125 | bbox_fill=0.7193
+14659 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_76.png | useful=14659 | useful_pct=0.2896 | bbox=166x122 | bbox_fill=0.7238
+14381 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_77.png | useful=14381 | useful_pct=0.2841 | bbox=164x121 | bbox_fill=0.7247
+14101 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_78.png | useful=14101 | useful_pct=0.2785 | bbox=161x120 | bbox_fill=0.7299
+13923 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_79.png | useful=13923 | useful_pct=0.2750 | bbox=160x120 | bbox_fill=0.7252
+13655 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_80.png | useful=13655 | useful_pct=0.2697 | bbox=159x120 | bbox_fill=0.7157
+13316 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_68.png | useful=13316 | useful_pct=0.2630 | bbox=168x125 | bbox_fill=0.6341
+13244 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_81.png | useful=13244 | useful_pct=0.2616 | bbox=156x119 | bbox_fill=0.7134
+13206 | test | Adenocarcinoma (NSCLC) | 217780 | 217780_3_67.png | useful=13206 | useful_pct=0.2609 | bbox=170x125 | bbox_fill=0.6215
+
+[top_bbox_fill_pct]
+1.0 | test | Adenocarcinoma (NSCLC) | 106204 | 106204_1_98.png | useful=30 | useful_pct=0.0006 | bbox=6x5 | bbox_fill=1.0000
+1.0 | test | Adenocarcinoma (NSCLC) | 121169 | 121169_1_64.png | useful=2 | useful_pct=0.0000 | bbox=2x1 | bbox_fill=1.0000
+1.0 | test | Adenocarcinoma (NSCLC) | 131963 | 131963_1_119.png | useful=2 | useful_pct=0.0000 | bbox=2x1 | bbox_fill=1.0000
+1.0 | test | Carcinoma Escamoso (NSCLC) | 114248 | 114248_1_62.png | useful=3 | useful_pct=0.0001 | bbox=3x1 | bbox_fill=1.0000
+1.0 | test | Carcinoma Escamoso (NSCLC) | 117534 | 117534_1_32.png | useful=6 | useful_pct=0.0001 | bbox=6x1 | bbox_fill=1.0000
+1.0 | train | Adenocarcinoma (NSCLC) | 101834 | 101834_1_84.png | useful=3 | useful_pct=0.0001 | bbox=1x3 | bbox_fill=1.0000
+1.0 | train | Adenocarcinoma (NSCLC) | 102660 | 102660_1_72.png | useful=4 | useful_pct=0.0001 | bbox=2x2 | bbox_fill=1.0000
+1.0 | train | Adenocarcinoma (NSCLC) | 108061 | 108061_1_80.png | useful=1 | useful_pct=0.0000 | bbox=1x1 | bbox_fill=1.0000
+1.0 | train | Adenocarcinoma (NSCLC) | 112041 | 112041_1_59.png | useful=4 | useful_pct=0.0001 | bbox=4x1 | bbox_fill=1.0000
+1.0 | train | Adenocarcinoma (NSCLC) | 112073 | 112073_1_90.png | useful=1 | useful_pct=0.0000 | bbox=1x1 | bbox_fill=1.0000
+1.0 | train | Adenocarcinoma (NSCLC) | 112258 | 112258_1_79.png | useful=7 | useful_pct=0.0001 | bbox=1x7 | bbox_fill=1.0000
+1.0 | train | Adenocarcinoma (NSCLC) | 112506 | 112506_2_96.png | useful=1 | useful_pct=0.0000 | bbox=1x1 | bbox_fill=1.0000
+1.0 | train | Adenocarcinoma (NSCLC) | 118681 | 118681_1_104.png | useful=12 | useful_pct=0.0002 | bbox=4x3 | bbox_fill=1.0000
+1.0 | train | Adenocarcinoma (NSCLC) | 126446 | 126446_6_96.png | useful=12 | useful_pct=0.0002 | bbox=4x3 | bbox_fill=1.0000
+1.0 | train | Adenocarcinoma (NSCLC) | 126446 | 126446_6_97.png | useful=25 | useful_pct=0.0005 | bbox=5x5 | bbox_fill=1.0000
